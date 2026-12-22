@@ -1,0 +1,9 @@
+code,name,category,price_incl_vat_usd
+MNU-01,Classic Beef Burger,Burgers,7.5
+MNU-02,Cheese Burger,Burgers,8.0
+MNU-03,Chicken Sub,Subs,7.0
+MNU-04,Turkey Sub,Subs,6.5
+MNU-05,Halloumi Sub,Subs,6.0
+MNU-06,Chicken Fajita Sub,Subs,7.5
+MNU-07,Fries Regular,Sides,2.5
+MNU-08,Soft Drink,Drinks,1.5

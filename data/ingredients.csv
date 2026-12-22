@@ -1,0 +1,23 @@
+code,name,purchase_unit,pack_size,base_unit,pack_price_usd,yield_pct
+ING-001,Sub bun 20cm,bag of 12,12,pcs,4.2,100
+ING-002,Burger bun,bag of 8,8,pcs,2.8,100
+ING-003,Beef patty 150g,box of 40,40,pcs,52.0,100
+ING-004,Chicken breast,5 kg box,5000,g,27.5,85
+ING-005,Turkey slices,1 kg pack,1000,g,11.4,100
+ING-006,Cheddar slices,pack of 84,84,pcs,9.66,100
+ING-007,Mozzarella grated,2 kg bag,2000,g,15.8,100
+ING-008,Iceberg lettuce,1 head,600,g,1.1,70
+ING-009,Tomato,5 kg crate,5000,g,6.0,90
+ING-010,Onion,10 kg sack,10000,g,7.0,88
+ING-011,Pickles,3 kg jar,3000,g,8.1,100
+ING-012,Mayonnaise,4 L tub,4000,ml,9.2,100
+ING-013,Garlic sauce,2 kg tub,2000,g,6.4,100
+ING-014,BBQ sauce,2 L bottle,2000,ml,7.0,100
+ING-015,Frozen fries,2.5 kg bag,2500,g,6.25,95
+ING-016,Frying oil,18 L tin,18000,ml,34.2,100
+ING-017,Halloumi,1 kg block,1000,g,16.0,95
+ING-018,Mushroom,2 kg box,2000,g,6.8,92
+ING-019,Bell pepper,5 kg box,5000,g,9.5,80
+ING-020,Soft drink can,tray of 24,24,pcs,7.2,100
+ING-021,Wrapping paper,pack of 500,500,pcs,6.0,100
+ING-022,Takeaway box,pack of 200,200,pcs,16.0,100
