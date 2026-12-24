@@ -20,7 +20,7 @@ Forecast each ingredient's use per branch for next week from sales history and r
 
 ## 3. Variance detective
 
-Simulate month-end counts, compare actual with theoretical usage, rank the gaps in USD, and separate likely causes: waste, theft risk, recipe drift or data errors. Builds on modules 3, 5 and 10.
+Compare what each branch bought with what its sales and recipes should have used (remember yield), rank the gaps in USD, and separate likely causes: waste, theft risk, recipe drift or data errors. One branch and one ingredient stand out. Builds on modules 3, 5 and 10.
 
 ## 4. AI invoice and price watcher
 
