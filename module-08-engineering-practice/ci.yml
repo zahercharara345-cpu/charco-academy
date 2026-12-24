@@ -1,0 +1,13 @@
+# Module 8: continuous integration. Copy this file to .github/workflows/ci.yml in your fork.
+# Every push and pull request should then run your tests on GitHub's machines.
+#
+# Finish it so that:
+#  - a job named "python" checks out the code, sets up Python 3.12, installs requirements.txt
+#    and runs: pytest -q module-02-recipe-cost module-08-engineering-practice
+#  - a job named "typescript" checks out the code, sets up Node 22, and in the folder
+#    module-06-typescript-receiving runs npm install and npm test
+# Look up actions/checkout, actions/setup-python and actions/setup-node in the GitHub docs.
+name: tests
+on: [push, pull_request]
+jobs:
+  # TODO

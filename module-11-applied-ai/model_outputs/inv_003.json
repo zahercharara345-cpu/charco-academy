@@ -1,0 +1,6 @@
+{"supplier": "Dairy House sarl", "invoice_no": "DH-5531", "date": "2026-11-02", "currency": "USD",
+ "lines": [
+  {"description": "Halloumi cheese block 1kg", "qty": 8, "unit": "block", "unit_price": 21.60, "amount": 172.80},
+  {"description": "Mozarella grated 2kg bag", "qty": "three", "unit": "bag", "unit_price": 15.80, "amount": 47.40}
+ ],
+ "total": 230.20}

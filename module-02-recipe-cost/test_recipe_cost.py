@@ -76,7 +76,7 @@ def test_suggested_price_rounds_up_to_quarter():
 
 def test_load_ingredients():
     ing = rc.load_ingredients()
-    assert len(ing) == 22
+    assert len(ing) == 23
     assert ing["ING-003"]["cost_per_unit"] == pytest.approx(1.30)
     assert ing["ING-004"]["yield_pct"] == 85
 

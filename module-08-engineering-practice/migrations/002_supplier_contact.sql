@@ -1,0 +1,6 @@
+-- Your migration. The purchasing team asked for two changes:
+-- 1. suppliers get an optional email column
+-- 2. invoices get a status column: text, required, default 'draft',
+--    only 'draft', 'approved' or 'void' allowed
+-- Never edit 001: add the change here.
+-- TODO: write your answer here

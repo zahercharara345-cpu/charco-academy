@@ -1,0 +1,11 @@
+-- Module 4, part A: design the purchasing tables.
+--
+-- suppliers:     code (primary key), name (required), phone (optional)
+-- invoices:      id (integer primary key), invoice_no (required), supplier_code (must exist in
+--                suppliers), branch (must exist in branches), invoice_date (required),
+--                the same invoice_no may not appear twice for one supplier
+-- invoice_lines: id (integer primary key), invoice_id (must exist in invoices),
+--                ingredient_code (must exist in ingredients), packs (must be > 0),
+--                pack_price_usd (must be >= 0)
+
+-- TODO: write your answer here

@@ -1,0 +1,12 @@
+FRESH FARM PRODUCE  -  Tel +961 70 123 456  -  orders@freshfarm.example
+Invoice No: FF-2026-0912        Date: 14/09/2026
+Deliver to: Submarino Foods, Harbour branch
+
+Item                         Qty   Unit        Unit price   Amount
+Tomatos red                  3     crate 5kg   6.10         18.30
+Iceberg lettuce              10    head        1.15         11.50
+Onions yellow                1     sack 10kg   7.20          7.20
+Peppers mixed (bell)         2     box 5kg     9.80         19.60
+
+TOTAL USD                                                   56.60
+Bank: IBAN LB62 0999 0000 0001 0019 0122 9114

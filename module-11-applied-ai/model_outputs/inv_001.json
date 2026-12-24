@@ -1,0 +1,8 @@
+{"supplier": "Fresh Farm Produce", "invoice_no": "FF-2026-0912", "date": "2026-09-14", "currency": "USD",
+ "lines": [
+  {"description": "Tomatos red", "qty": 3, "unit": "crate 5kg", "unit_price": 6.10, "amount": 18.30},
+  {"description": "Iceberg lettuce", "qty": 10, "unit": "head", "unit_price": 1.15, "amount": 11.50},
+  {"description": "Onions yellow", "qty": 1, "unit": "sack 10kg", "unit_price": 7.20, "amount": 7.20},
+  {"description": "Peppers mixed (bell)", "qty": 2, "unit": "box 5kg", "unit_price": 9.80, "amount": 19.60}
+ ],
+ "total": 56.60}
