@@ -6,7 +6,7 @@ All data in this repo is made up for teaching. It is not real business data.
 
 ## How the course works
 
-- Self-paced, about 12 hours a week for 12 weeks (20 weeks at most).
+- Self-paced, about 12 hours a week for 12 weeks, then two weeks for a capstone project (20 weeks at most).
 - Each module has short lessons, a lab in this repo, a quiz, and a weekly live clinic.
 - Each lab comes with automatic tests. A lab is done when all of them are green (`pytest -q`, or `npm test` in modules 6 and 7).
 
@@ -43,6 +43,10 @@ python -m pip install -r requirements.txt
 ## Sample data
 
 A year (2026) of invented daily sales, purchases, staff and shifts for three branches. Purchases follow what the recipes need, plus normal waste. A few problems are planted in the data for you to find.
+
+## Handing in your work
+
+Create a **private** repo in your own GitHub account, push your labs to it and invite your trainer. No GitHub yet? Send the lab folder as a ZIP. Module 8 is the only lab you do in a public fork.
 
 ## Rules
 

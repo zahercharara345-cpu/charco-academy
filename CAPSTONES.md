@@ -1,6 +1,6 @@
 # Capstone projects
 
-Pick one in week 11. Build it on the sample data in this repo, in your own fork, over two weeks. Reuse code from your labs.
+Pick one in week 11 and build it in weeks 13 and 14, on the sample data in this repo, in your own private copy. Reuse code from your labs.
 
 ## What every capstone must have
 
